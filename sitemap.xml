@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://blog-do-imperio.vercel.app/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/artigos/como-escolher-produto-que-vende/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/artigos/comissao-extra-shopee-explicada/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/artigos/como-montar-vitrine-de-afiliado/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/artigos/erros-que-derrubam-conta-de-afiliado/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/artigos/como-ler-comissao-em-reais/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/artigos/calendario-de-postagem-afiliado/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/moda/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/beleza/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/casa/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/eletronicos/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/saude/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/fitness/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/pet/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/bebe/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/esporte/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/categorias/ferramentas/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/amazon/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/mercado-livre/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/shopee/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/monetizze/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/hotmart/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/eduzz/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/plataformas/cakto/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/reviews/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/reviews/tapete-gelado-refrescante-pet-review/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/reviews/kit-2-mini-ventilador-portatil-usb-review/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://blog-do-imperio.vercel.app/reviews/perfume-arabe-yara-isabelle-100ml-review/</loc><lastmod>2027-01-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://blog-do-imperio.vercel.app/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/og-image.png</image:loc><image:title>Blog do Império do Afiliado</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/artigos/como-escolher-produto-que-vende/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/como-escolher-produto.jpg</image:loc><image:title>Como escolher produto de afiliado que vende: o critério antes do link</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/artigos/comissao-extra-shopee-explicada/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/comissao-extra-shopee.jpg</image:loc><image:title>Comissão Extra da Shopee explicada: onde está o dinheiro do afiliado</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/artigos/como-montar-vitrine-de-afiliado/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/montar-vitrine.jpg</image:loc><image:title>Como montar uma vitrine de afiliado que o Google encontra</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/artigos/erros-que-derrubam-conta-de-afiliado/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/erros-que-derrubam-conta.jpg</image:loc><image:title>Erros que derrubam a conta do afiliado (e como postar sem cair)</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/artigos/como-ler-comissao-em-reais/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/comissao-em-reais.jpg</image:loc><image:title>Como ler a comissão em reais: a conta que decide o garimpo</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/artigos/calendario-de-postagem-afiliado/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/calendario-de-postagem.jpg</image:loc><image:title>Calendário de postagem do afiliado: rotina diária que não derruba a conta</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/moda/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/beleza/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/casa/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/eletronicos/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/saude/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/fitness/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/pet/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/bebe/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/esporte/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/categorias/ferramentas/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/amazon/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/mercado-livre/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/shopee/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/monetizze/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/hotmart/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/eduzz/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/plataformas/cakto/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/reviews/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://blog-do-imperio.vercel.app/reviews/tapete-gelado-refrescante-pet-review/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/review-tapete-gelado-pet.jpg</image:loc><image:title>Tapete Gelado Refrescante para Cães e Gatos</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/reviews/kit-2-mini-ventilador-portatil-usb-review/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/review-mini-ventilador-usb.jpg</image:loc><image:title>Kit 2 Mini Ventilador Portátil Recarregável USB</image:title></image:image></url>
+  <url><loc>https://blog-do-imperio.vercel.app/reviews/perfume-arabe-yara-isabelle-100ml-review/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>https://blog-do-imperio.vercel.app/img/review-perfume-yara.jpg</image:loc><image:title>Perfume Árabe Yara Isabelle 100ml</image:title></image:image></url>
 </urlset>
