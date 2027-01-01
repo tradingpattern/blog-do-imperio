@@ -73,25 +73,26 @@ main{max-width:1200px;margin:auto;padding:18px 16px 40px}
 .sec-head h2{font-family:Fraunces,Georgia,serif;font-size:1.55rem;margin:0;color:var(--violeta)}
 .sec-head a{font-weight:700;text-decoration:none;white-space:nowrap}
 .count{color:var(--muted);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:1024px){.grid{grid-template-columns:repeat(5,1fr)}}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 14px rgba(43,16,85,.08);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;align-items:stretch}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:14px}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1200px){.grid{grid-template-columns:repeat(5,1fr)}}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 14px rgba(43,16,85,.08);display:flex;flex-direction:column;height:100%;transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(43,16,85,.16)}
-.card .thumb{position:relative;display:block;background:#fff;aspect-ratio:1/1}
-.card .thumb img{width:100%;height:100%;object-fit:contain;padding:8px}
-.badge{position:absolute;top:8px;left:8px;background:var(--violeta);color:#fff;font-size:.7rem;font-weight:800;padding:4px 9px;border-radius:999px;letter-spacing:.04em}
-.badge.ml{background:#2d3277}.off{position:absolute;top:8px;right:8px;background:var(--verde);color:#fff;font-size:.75rem;font-weight:900;padding:4px 9px;border-radius:999px}
-.card-body{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:.95rem;line-height:1.35;margin:0 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.card .thumb{position:relative;display:block;flex:0 0 auto;background:#fff;aspect-ratio:1/1;overflow:hidden}
+.card .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px;display:block}
+.badge{position:absolute;top:8px;left:8px;z-index:1;background:var(--violeta);color:#fff;font-size:.7rem;font-weight:800;padding:4px 9px;border-radius:999px;letter-spacing:.04em}
+.badge.ml{background:#2d3277}.off{position:absolute;top:8px;right:8px;z-index:1;background:var(--verde);color:#fff;font-size:.75rem;font-weight:900;padding:4px 9px;border-radius:999px}
+.card-body{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:.92rem;line-height:1.35;margin:0 0 3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;height:2.7em}
 .card h3 a{color:var(--texto);text-decoration:none}
-.card .cat{color:var(--muted);font-size:.8rem;margin:0}
-.card .old{color:var(--muted);text-decoration:line-through;font-size:.85rem;margin:8px 0 0;min-height:1.2em}
+.card .cat{color:var(--muted);font-size:.78rem;margin:0;line-height:1.3}
+.card .old{color:var(--muted);text-decoration:line-through;font-size:.82rem;margin:auto 0 0;padding-top:8px;min-height:calc(1.2em + 8px);line-height:1.2}
 .card .old.vazio{text-decoration:none}
-.card .price{font-size:1.35rem;font-weight:900;color:var(--violeta);margin:0 0 10px}
-.btn{display:block;text-align:center;background:var(--dourado);color:var(--violeta);font-weight:900;text-decoration:none;padding:12px 16px;border-radius:12px;margin-top:auto;min-height:44px}
+.card .price{font-size:1.28rem;font-weight:900;color:var(--violeta);margin:0 0 9px;line-height:1.2}
+.btn{display:block;text-align:center;background:var(--dourado);color:var(--violeta);font-weight:900;text-decoration:none;padding:11px 14px;border-radius:12px;min-height:44px}
 .btn:hover{background:#ffd35c}
-.btn-grande{font-size:1.15rem;padding:16px 22px;border-radius:14px;box-shadow:0 8px 22px rgba(245,197,66,.45)}
+.btn-grande{font-size:1.15rem;padding:16px 22px;border-radius:14px;margin-top:10px;box-shadow:0 8px 22px rgba(245,197,66,.45)}
 .migalhas{color:var(--muted);font-size:.9rem;margin:4px 0 14px}
 .migalhas a{color:var(--violeta2);text-decoration:none;font-weight:600}
 .produto{display:grid;gap:22px;background:#fff;border-radius:20px;padding:22px;box-shadow:0 8px 28px rgba(43,16,85,.1)}
