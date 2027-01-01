@@ -1,68 +1,49 @@
-# Blog do Império — blog de reviews multiplataforma
+# Império Achados — imperioachados.shop
 
-Reformulado em 01/01/2027 por ordem do usuário: blog de REVIEW de produtos de
-Amazon, Mercado Livre, Shopee, Monetizze, Hotmart, Eduzz e Cakto.
-Publicado em https://blog-do-imperio.vercel.app (repo `tradingpattern/blog-do-imperio`,
-deploy automático na Vercel). Este pacote local é a fonte; publicar = atualizar o repositório.
+Vitrine de afiliado estilo marketplace (correção do usuário em 01/01/2027):
+todo artigo é um produto. Linguagem 100% de loja para o cliente — nada de
+projeto, guia ou bastidor. Marca: **Império Achados** (o domínio é o nome).
 
-## Estrutura (29 páginas + 404 premium)
-- Home de reviews: destaque por plataforma, últimos reviews, busca, categorias,
-  captura "achadinhos da semana" e link para a Vitrine do Império.
-- `/plataformas/` + página por plataforma (7): amazon, mercado-livre, shopee,
-  monetizze, hotmart, eduzz, cakto — texto de curadoria, critério do Império e reviews da plataforma.
-- `/reviews/` + página por review no molde completo (ver abaixo).
-- `/categorias/` (10 categorias de produto) e `/artigos/` (6 guias existentes, mantidos).
+## Estrutura
 
-## Padrão premium (01/01/2027, ordem do usuário)
-- Design violeta imperial + dourado com coroa, Fraunces + Inter, hero com selos de
-  confiança, cards de plataforma com status (ativa/em preparação), selo de nota nos
-  reviews, bloco "Como o Império avalia cada produto", caixa do autor, rodapé em
-  colunas (plataformas/categorias/transparência) e animação suave no scroll com
-  `prefers-reduced-motion` (sem JS o conteúdo já nasce visível).
-- CSS/JS nascem do gerador (constantes `CSS`/`JS` em `.src/gerar_blog.py`): editar lá
-  e rodar o gerador atualiza `assets/style.css` e `assets/busca.js`.
-- Acessibilidade: skip link, foco visível dourado, labels nos formulários, toque
-  mínimo ~44px, contraste conferido (todos os pares principais acima de 6:1).
-- Performance: imagens otimizadas (reviews recomprimidos), `width`/`height` em toda
-  imagem (sem CLS), lazy nos cards, `fetchpriority=high` na capa, fontes com
-  `display=swap` e preconnect.
-- SEO/AEO/GEO: title/description por página, canonical + hreflang, OG/Twitter com
-  dimensões e alt, schema Organization/WebSite (com SearchAction `?q=`) em toda
-  página + Blog/CollectionPage/Article/Review (com prós/contras)/Product/Offer/
-  FAQPage/BreadcrumbList/ItemList, sitemap com prioridade, frequência e imagens,
-  robots com robôs de IA declarados, favicon, manifest e 404 premium `noindex`.
+- `/` — home marketplace: busca, banner carrossel das melhores ofertas, chips
+  de categoria/loja com filtro, grade de produtos e seções por categoria.
+- `/ofertas/` — todas as ofertas, com busca (`?q=`) e filtros.
+- `/produto/<slug>/` — página própria de cada produto: foto grande, preço e
+  desconto, descrição de venda honesta, prós, para quem serve, FAQ, produtos
+  relacionados e botão direto pelo link de afiliado real (`#publi`,
+  `rel="sponsored nofollow noopener"`). Schema Product/Offer + FAQPage +
+  BreadcrumbList.
+- `/categoria/<slug>/` — Moda, Beleza, Casa, Eletrônicos, Saúde, Fitness,
+  Pet, Bebê, Esporte, Ferramentas.
+- `/plataforma/<slug>/` — Shopee e Mercado Livre com produtos; Amazon,
+  Hotmart, Eduzz, Cakto e Monetizze "em breve" (noindex, fora do sitemap)
+  até existir link de afiliado real — nunca inventar produto/preço/foto/link.
 
-## Molde de review (gerador `.src/gerar_blog.py`, lista `REVIEWS`)
-Copie um item de `REVIEWS` e troque os campos. A página nasce com: foto oficial/ilustrativa,
-veredito rápido com nota editorial do Império, CTA direto para a plataforma (topo e fim),
-prós/contras, para quem serve/não serve, corpo, tabela de especificações/preço, FAQ com
-resposta na primeira frase, captura de e-mail, outros reviews e schema
-Review + Product/Offer + FAQPage + BreadcrumbList. CTA sempre com `#publi` visível e
-`rel="sponsored nofollow noopener"`, nova aba, direto para a plataforma (sem passar pela vitrine).
+## Produtos
 
-## Regras por plataforma (inegociáveis)
-- Só link de afiliado REAL do usuário. Nunca inventar produto, preço, foto, link ou depoimento.
-- Shopee (s.shopee.com.br) e Mercado Livre (meli.la): ativas, links reais já em uso na vitrine.
-- Amazon: conta de afiliado estava bloqueada — só entra review quando destravar e o link for real dele.
-- Monetizze, Hotmart, Eduzz, Cakto: só entram com link real quando a conta de afiliado estiver ativa.
-  Produto digital sem promessa de renda/ganho/resultado; descrever conteúdo, garantia e para quem serve.
-- Preço sempre com data de conferência e aviso de que pode mudar. Nota é editorial nossa, não avaliação inventada de cliente.
-- Plataforma sem review ainda mostra "em preparação" — nunca preencher com produto/link fictício.
+Extraídos dos cards reais de `~/workspace/imperio-vitrine-vercel/index.html`
+(nome, preço, desconto, foto oficial em `img/`, categoria, loja e link de
+afiliado real). Em 01/01/2027: 43 produtos (37 Shopee, 6 Mercado Livre).
+Produto novo garimpado entra na vitrine e, ao regerar, ganha página própria.
 
-## SEO/AEO/GEO
-Title/description por página, schema Organization (+ Blog/CollectionPage/Article/Review/FAQPage/
-BreadcrumbList), robots liberando Google/Bing e robôs de IA declarados, sitemap com todas as URLs,
-favicon, OG/Twitter, HTML completo no servidor, links internos conferidos.
-Arquivos de verificação do Google/Bing vivem no repositório — não remover ao atualizar.
+## SEO
 
-## Publicar atualização (sem arrastar)
-1. Rodar `python3 .src/gerar_blog.py` e conferir prints/links.
-2. Refazer `imperio-blog.zip` (index na raiz, sem prints nem `.src`).
-3. Atualizar o repo `tradingpattern/blog-do-imperio` com o zip (workflow descompacta) —
-   deploy automático na Vercel; conferir ao vivo home, plataforma e review.
-4. Reenviar `sitemap.xml` no Search Console + Bing.
+BASE já é o domínio final `https://imperioachados.shop` (canonical, OG,
+schema Organization "Império Achados", sitemap com todas as URLs indexáveis,
+robots liberando Google/Bing e robôs de IA declarados, favicon, imagem de
+compartilhamento, HTML completo no servidor, title/description por produto).
 
-## Pendências
-- Captura de e-mail hoje abre e-mail para tradingparttern@gmail.com (sem backend):
-  trocar pelo formulário/lista oficial (ex.: E-goi) quando conectar.
-- Página do guia ainda sem URL pública: adicionar link nos CTAs quando publicar.
+## Gerar e publicar
+
+```bash
+python3 .src/gerar_blog.py   # regenera tudo + auditoria (links, schema, termos)
+```
+
+Publicação (via navegador, caminho sem arrastar): atualizar o repositório
+`tradingpattern/blog-do-imperio` com `imperio-blog.zip` (workflow descompacta,
+deploy automático na Vercel), **sem remover** os arquivos de verificação do
+Google (`google*.html`) e do Bing (`BingSiteAuth.xml`) que vivem no
+repositório. Depois: ligar o domínio `imperioachados.shop` no projeto Vercel
+(apex + www), cadastrar a propriedade do domínio no Search Console + Bing e
+enviar o sitemap; manter o endereço `.vercel.app` redirecionando para o domínio.
