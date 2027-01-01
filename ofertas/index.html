@@ -115,13 +115,27 @@ details{border-bottom:1px solid var(--borda);padding:6px 0}
 details summary{font-weight:700;cursor:pointer;padding:10px 0;color:var(--violeta)}
 details p{margin:0 0 12px;color:#3d3157}
 .vazio{background:#fff;border-radius:16px;padding:28px;text-align:center;color:var(--muted)}
-footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
-.rodape{max-width:1200px;margin:auto;padding:34px 16px;display:grid;gap:24px}
-@media(min-width:800px){.rodape{grid-template-columns:2fr 1fr 1fr}}
-.rodape h3{color:#fff;font-family:Fraunces,Georgia,serif;margin:0 0 10px}
-.rodape a{color:#d9ccff;text-decoration:none;display:block;padding:4px 0}
+.ver-mais-wrap{text-align:center;margin:26px 0 8px}
+.btn-ver-mais{border:0;background:var(--violeta);color:#fff;font-weight:900;font-size:1.05rem;padding:15px 34px;border-radius:999px;cursor:pointer;min-height:52px;box-shadow:0 8px 22px rgba(43,16,85,.28);width:min(100%,420px)}
+.btn-ver-mais:hover{background:var(--violeta2)}
+.ver-mais-info{color:var(--muted);font-weight:600;margin:10px 0 0;font-size:.92rem}
+footer{background:linear-gradient(120deg,var(--violeta),var(--violeta2));color:#e6dcff;margin-top:36px}
+.rodape{max-width:1200px;margin:auto;padding:28px 16px 18px;display:grid;gap:20px 28px}
+@media(min-width:860px){.rodape{grid-template-columns:1.35fr 1.25fr .75fr;align-items:start}}
+.rodape h3{color:#fff;font-family:Fraunces,Georgia,serif;font-size:1.08rem;margin:0 0 9px}
+.rodape p{margin:0;line-height:1.5}
+.rodape a{color:#d9ccff;text-decoration:none}
 .rodape a:hover{color:var(--dourado)}
-.rodape .transp{font-size:.85rem;color:#bda9e8;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;grid-column:1/-1}
+.rodape-marca h3{font-size:1.35rem}
+.rodape-marca .coroa{color:var(--dourado)}
+.rodape-lojas{margin-top:10px!important;font-weight:700;color:#fff}
+.rodape-lojas a{color:var(--dourado)}
+.rodape-cats{display:flex;flex-wrap:wrap;gap:7px}
+.rodape-cats a{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 12px;font-size:.9rem;font-weight:600;line-height:1.2}
+.rodape-cats a:hover{border-color:var(--dourado)}
+.rodape-uteis a{display:block;padding:3px 0;font-weight:600}
+@media(max-width:859px){.rodape-uteis{display:flex;flex-wrap:wrap;gap:4px 18px}.rodape-uteis h3{flex-basis:100%}}
+.rodape .transp{font-size:.82rem;color:#bda9e8;border-top:1px solid rgba(255,255,255,.18);padding-top:12px;grid-column:1/-1;line-height:1.45}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
 .reveal.visivel{opacity:1;transform:none}
 @media(max-width:640px){.slide{grid-template-columns:1fr}.slide .foto img{max-height:220px}.topo{position:static}.produto{padding:16px}.nav{order:3;flex-basis:100%;padding-bottom:2px}.topo-in{gap:10px;padding:12px 16px 8px}}
@@ -144,7 +158,7 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
 <p class="migalhas"><a href="/">Início</a> › Ofertas</p>
 <section class="hero"><h1>Todas as ofertas</h1><p>43 achadinhos selecionados com preço conferido. Use a busca ou filtre por categoria e loja.</p></section>
 <nav class="chips" aria-label="Filtrar ofertas"><button class="chip ativo" data-filtro="all">Tudo</button><button class="chip" data-filtro="cat" data-valor="Moda">Moda<span class="qtd">14</span></button><button class="chip" data-filtro="cat" data-valor="Beleza">Beleza<span class="qtd">7</span></button><button class="chip" data-filtro="cat" data-valor="Casa">Casa<span class="qtd">3</span></button><button class="chip" data-filtro="cat" data-valor="Eletrônicos">Eletrônicos<span class="qtd">3</span></button><button class="chip" data-filtro="cat" data-valor="Saúde">Saúde<span class="qtd">2</span></button><button class="chip" data-filtro="cat" data-valor="Fitness">Fitness<span class="qtd">3</span></button><button class="chip" data-filtro="cat" data-valor="Pet">Pet<span class="qtd">3</span></button><button class="chip" data-filtro="cat" data-valor="Bebê">Bebê<span class="qtd">3</span></button><button class="chip" data-filtro="cat" data-valor="Esporte">Esporte<span class="qtd">3</span></button><button class="chip" data-filtro="cat" data-valor="Ferramentas">Ferramentas<span class="qtd">2</span></button><button class="chip" data-filtro="store" data-valor="Shopee">Shopee<span class="qtd">37</span></button><button class="chip" data-filtro="store" data-valor="Mercado Livre">Mercado Livre<span class="qtd">6</span></button></nav>
-<div class="sec-head"><h2>Ofertas</h2><span class="count" id="count"></span></div>
+<div class="sec-head"><h2>Ofertas</h2><span class="count" id="count">43 ofertas</span></div>
 <div class="grid" id="grid"><article class="card" data-cat="Eletrônicos" data-store="Shopee" data-name="kit 2 mini ventilador portatil recarregavel usb verao eletronicos shopee">
 <a class="thumb" href="/produto/kit-2-mini-ventilador-portatil-recarregavel-usb-verao/" aria-label="Ver Kit 2 Mini Ventilador Portátil Recarregável USB — Verão"><img src="/img/kit-2-mini-ventilador-portatil-recarregavel-usb.jpg" alt="Kit 2 Mini Ventilador Portátil Recarregável USB — Verão" loading="lazy" width="654" height="654"><span class="badge">Shopee</span></a>
 <div class="card-body"><h3><a href="/produto/kit-2-mini-ventilador-portatil-recarregavel-usb-verao/">Kit 2 Mini Ventilador Portátil Recarregável USB — Verão</a></h3><p class="cat">Eletrônicos · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 26,99</p>
@@ -240,90 +254,14 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
 <article class="card" data-cat="Moda" data-store="Shopee" data-name="vestido festa bolso cetim amarracao moda feminina moda shopee">
 <a class="thumb" href="/produto/vestido-festa-bolso-cetim-amarracao-moda-feminina/" aria-label="Ver Vestido Festa Bolso Cetim Amarração — Moda Feminina"><img src="/img/vestido-festa-bolso-cetim-amarracao-moda-feminina.jpg" alt="Vestido Festa Bolso Cetim Amarração — Moda Feminina" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
 <div class="card-body"><h3><a href="/produto/vestido-festa-bolso-cetim-amarracao-moda-feminina/">Vestido Festa Bolso Cetim Amarração — Moda Feminina</a></h3><p class="cat">Moda · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 52,80</p>
-<a class="btn" href="https://s.shopee.com.br/5AvDrScWco" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Casa" data-store="Shopee" data-name="climatizador ventisol casa e conforto casa shopee">
-<a class="thumb" href="/produto/climatizador-ventisol-casa-e-conforto/" aria-label="Ver Climatizador Ventisol — Casa e Conforto"><img src="/img/climatizador-ventisol-casa-e-conforto.jpg" alt="Climatizador Ventisol — Casa e Conforto" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/climatizador-ventisol-casa-e-conforto/">Climatizador Ventisol — Casa e Conforto</a></h3><p class="cat">Casa · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 599,99</p>
-<a class="btn" href="https://s.shopee.com.br/7fcYq1YDPN" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Beleza" data-store="Shopee" data-name="clareador de manchas acido tranexamico 30g skincare beleza shopee">
-<a class="thumb" href="/produto/clareador-de-manchas-acido-tranexamico-30g-skincare/" aria-label="Ver Clareador de Manchas Ácido Tranexâmico 30g — Skincare"><img src="/img/clareador-de-manchas-acido-tranexamico-30g-skincare.jpg" alt="Clareador de Manchas Ácido Tranexâmico 30g — Skincare" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/clareador-de-manchas-acido-tranexamico-30g-skincare/">Clareador de Manchas Ácido Tranexâmico 30g — Skincare</a></h3><p class="cat">Beleza · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 28,90</p>
-<a class="btn" href="https://s.shopee.com.br/4qINSpVsaZ" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Beleza" data-store="Shopee" data-name="serum clareador facial vitamina c anti manchas skincare beleza shopee">
-<a class="thumb" href="/produto/serum-clareador-facial-vitamina-c-anti-manchas-skincare/" aria-label="Ver Sérum Clareador Facial Vitamina C Anti Manchas — Skincare"><img src="/img/serum-clareador-facial-vitamina-c-anti-manchas-skincare.jpg" alt="Sérum Clareador Facial Vitamina C Anti Manchas — Skincare" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/serum-clareador-facial-vitamina-c-anti-manchas-skincare/">Sérum Clareador Facial Vitamina C Anti Manchas — Skincare</a></h3><p class="cat">Beleza · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 49,90</p>
-<a class="btn" href="https://s.shopee.com.br/9fNdDhmbFI" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Casa" data-store="Shopee" data-name="jogo de panelas 13 pecas teflon tampa de vidro cozinha casa shopee">
-<a class="thumb" href="/produto/jogo-de-panelas-13-pecas-teflon-tampa-de-vidro-cozinha/" aria-label="Ver Jogo de Panelas 13 Peças Teflon Tampa de Vidro — Cozinha"><img src="/img/jogo-de-panelas-13-pecas-teflon-tampa-de-vidro-cozinha.jpg" alt="Jogo de Panelas 13 Peças Teflon Tampa de Vidro — Cozinha" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/jogo-de-panelas-13-pecas-teflon-tampa-de-vidro-cozinha/">Jogo de Panelas 13 Peças Teflon Tampa de Vidro — Cozinha</a></h3><p class="cat">Casa · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 130,90</p>
-<a class="btn" href="https://s.shopee.com.br/3VmzsNwTOy" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Eletrônicos" data-store="Shopee" data-name="fone bluetooth x55 gamer enc eletronicos eletronicos shopee">
-<a class="thumb" href="/produto/fone-bluetooth-x55-gamer-enc-eletronicos/" aria-label="Ver Fone Bluetooth X55 Gamer ENC — Eletrônicos"><img src="/img/fone-bluetooth-x55-gamer-enc-eletronicos.jpg" alt="Fone Bluetooth X55 Gamer ENC — Eletrônicos" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/fone-bluetooth-x55-gamer-enc-eletronicos/">Fone Bluetooth X55 Gamer ENC — Eletrônicos</a></h3><p class="cat">Eletrônicos · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 20,37</p>
-<a class="btn" href="https://s.shopee.com.br/8poWEDFMZ6" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Fitness" data-store="Shopee" data-name="macaquinho fitness suplex roupa de academia fitness shopee">
-<a class="thumb" href="/produto/macaquinho-fitness-suplex-roupa-de-academia/" aria-label="Ver Macaquinho Fitness Suplex — Roupa de Academia"><img src="/img/macaquinho-fitness-suplex-roupa-de-academia.jpg" alt="Macaquinho Fitness Suplex — Roupa de Academia" loading="lazy" width="600" height="600"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/macaquinho-fitness-suplex-roupa-de-academia/">Macaquinho Fitness Suplex — Roupa de Academia</a></h3><p class="cat">Fitness · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 29,99</p>
-<a class="btn" href="https://s.shopee.com.br/80FPEoOaIv" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Fitness" data-store="Shopee" data-name="creatina dark lab 1kg suplemento fitness fitness shopee">
-<a class="thumb" href="/produto/creatina-dark-lab-1kg-suplemento-fitness/" aria-label="Ver Creatina Dark Lab 1kg — Suplemento Fitness"><img src="/img/creatina-dark-lab-1kg-suplemento-fitness.jpg" alt="Creatina Dark Lab 1kg — Suplemento Fitness" loading="lazy" width="635" height="635"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/creatina-dark-lab-1kg-suplemento-fitness/">Creatina Dark Lab 1kg — Suplemento Fitness</a></h3><p class="cat">Fitness · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 87,90</p>
-<a class="btn" href="https://s.shopee.com.br/2VuSgdpTA9" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Saúde" data-store="Shopee" data-name="massageador gokoco profissional saude e bem estar saude shopee">
-<a class="thumb" href="/produto/massageador-gokoco-profissional-saude-e-bem-estar/" aria-label="Ver Massageador GOKOCO Profissional — Saúde e Bem-estar"><img src="/img/massageador-gokoco-profissional-saude-e-bem-estar.jpg" alt="Massageador GOKOCO Profissional — Saúde e Bem-estar" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/massageador-gokoco-profissional-saude-e-bem-estar/">Massageador GOKOCO Profissional — Saúde e Bem-estar</a></h3><p class="cat">Saúde · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 79,00</p>
-<a class="btn" href="https://s.shopee.com.br/1LiVISqO4I" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Eletrônicos" data-store="Shopee" data-name="fone tws pro4 bluetooth 5 3 eletronicos eletronicos shopee">
-<a class="thumb" href="/produto/fone-tws-pro4-bluetooth-5-3-eletronicos/" aria-label="Ver Fone TWS Pro4 Bluetooth 5.3 — Eletrônicos"><img src="/img/fone-tws-pro4-bluetooth-5-3-eletronicos.jpg" alt="Fone TWS Pro4 Bluetooth 5.3 — Eletrônicos" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/fone-tws-pro4-bluetooth-5-3-eletronicos/">Fone TWS Pro4 Bluetooth 5.3 — Eletrônicos</a></h3><p class="cat">Eletrônicos · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 40,98</p>
-<a class="btn" href="https://s.shopee.com.br/4qINSrzrxw" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Fitness" data-store="Shopee" data-name="creatina dark lab 500g suplemento fitness fitness shopee">
-<a class="thumb" href="/produto/creatina-dark-lab-500g-suplemento-fitness/" aria-label="Ver Creatina Dark Lab 500g — Suplemento Fitness"><img src="/img/creatina-dark-lab-500g-suplemento-fitness.jpg" alt="Creatina Dark Lab 500g — Suplemento Fitness" loading="lazy" width="578" height="578"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/creatina-dark-lab-500g-suplemento-fitness/">Creatina Dark Lab 500g — Suplemento Fitness</a></h3><p class="cat">Fitness · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 49,90</p>
-<a class="btn" href="https://s.shopee.com.br/4LM6s0Hg8n" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Saúde" data-store="Shopee" data-name="escova facial eletrica silicone recarregavel cuidados com a pele saude shopee">
-<a class="thumb" href="/produto/escova-facial-eletrica-silicone-recarregavel-cuidados-com-a-pele/" aria-label="Ver Escova Facial Elétrica Silicone Recarregável — Cuidados com a Pele"><img src="/img/escova-facial-eletrica-silicone-recarregavel-cuidados-com-a.jpg" alt="Escova Facial Elétrica Silicone Recarregável — Cuidados com a Pele" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/escova-facial-eletrica-silicone-recarregavel-cuidados-com-a-pele/">Escova Facial Elétrica Silicone Recarregável — Cuidados com a Pele</a></h3><p class="cat">Saúde · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 13,99</p>
-<a class="btn" href="https://s.shopee.com.br/9V4D1SzENc" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Esporte" data-store="Shopee" data-name="tenis corrida chunta esporte esporte shopee">
-<a class="thumb" href="/produto/tenis-corrida-chunta-esporte/" aria-label="Ver Tênis Corrida Chunta — Esporte"><img src="/img/tenis-corrida-chunta-esporte.jpg" alt="Tênis Corrida Chunta — Esporte" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/tenis-corrida-chunta-esporte/">Tênis Corrida Chunta — Esporte</a></h3><p class="cat">Esporte · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 153,81</p>
-<a class="btn" href="https://s.shopee.com.br/2gDst3Cjy9" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Bebê" data-store="Shopee" data-name="fralda pampers confort sec xg 100un bebe bebe shopee">
-<a class="thumb" href="/produto/fralda-pampers-confort-sec-xg-100un-bebe/" aria-label="Ver Fralda Pampers Confort Sec XG 100un — Bebê"><img src="/img/fralda-pampers-confort-sec-xg-100un-bebe.jpg" alt="Fralda Pampers Confort Sec XG 100un — Bebê" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/fralda-pampers-confort-sec-xg-100un-bebe/">Fralda Pampers Confort Sec XG 100un — Bebê</a></h3><p class="cat">Bebê · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 169,90</p>
-<a class="btn" href="https://s.shopee.com.br/80FPEpJiBE" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Ferramentas" data-store="Shopee" data-name="jogo chave catraca 40 46 pecas ferramentas ferramentas shopee">
-<a class="thumb" href="/produto/jogo-chave-catraca-40-46-pecas-ferramentas/" aria-label="Ver Jogo Chave Catraca 40/46 Peças — Ferramentas"><img src="/img/jogo-chave-catraca-40-46-pecas-ferramentas.jpg" alt="Jogo Chave Catraca 40/46 Peças — Ferramentas" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/jogo-chave-catraca-40-46-pecas-ferramentas/">Jogo Chave Catraca 40/46 Peças — Ferramentas</a></h3><p class="cat">Ferramentas · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 28,99</p>
-<a class="btn" href="https://s.shopee.com.br/AKdK0sCUMS" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Pet" data-store="Shopee" data-name="caixa de areia alta com pa higiene para gatos pet shopee">
-<a class="thumb" href="/produto/caixa-de-areia-alta-com-pa-higiene-para-gatos/" aria-label="Ver Caixa de Areia Alta com Pá — Higiene para Gatos"><img src="/img/caixa-de-areia-alta-com-pa-higiene-para-gatos.jpg" alt="Caixa de Areia Alta com Pá — Higiene para Gatos" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/caixa-de-areia-alta-com-pa-higiene-para-gatos/">Caixa de Areia Alta com Pá — Higiene para Gatos</a></h3><p class="cat">Pet · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 49,99</p>
-<a class="btn" href="https://s.shopee.com.br/AAJtokmCxo" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Pet" data-store="Shopee" data-name="areia gatissimo premium 4kg higiene para gatos pet shopee">
-<a class="thumb" href="/produto/areia-gatissimo-premium-4kg-higiene-para-gatos/" aria-label="Ver Areia Gatíssimo Premium 4kg — Higiene para Gatos"><img src="/img/areia-gatissimo-premium-4kg-higiene-para-gatos.jpg" alt="Areia Gatíssimo Premium 4kg — Higiene para Gatos" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/areia-gatissimo-premium-4kg-higiene-para-gatos/">Areia Gatíssimo Premium 4kg — Higiene para Gatos</a></h3><p class="cat">Pet · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 16,99</p>
-<a class="btn" href="https://s.shopee.com.br/4qINSwkVs0" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Bebê" data-store="Shopee" data-name="aspirador nasal eletrico cuidados com o bebe bebe shopee">
-<a class="thumb" href="/produto/aspirador-nasal-eletrico-cuidados-com-o-bebe/" aria-label="Ver Aspirador Nasal Elétrico — Cuidados com o Bebê"><img src="/img/aspirador-nasal-eletrico-cuidados-com-o-bebe.jpg" alt="Aspirador Nasal Elétrico — Cuidados com o Bebê" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/aspirador-nasal-eletrico-cuidados-com-o-bebe/">Aspirador Nasal Elétrico — Cuidados com o Bebê</a></h3><p class="cat">Bebê · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 46,97</p>
-<a class="btn" href="https://s.shopee.com.br/9V4D1aVX1g" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Esporte" data-store="Shopee" data-name="tenis corrida outono feminino esporte esporte shopee">
-<a class="thumb" href="/produto/tenis-corrida-outono-feminino-esporte/" aria-label="Ver Tênis Corrida Outono Feminino — Esporte"><img src="/img/tenis-corrida-outono-feminino-esporte.jpg" alt="Tênis Corrida Outono Feminino — Esporte" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/tenis-corrida-outono-feminino-esporte/">Tênis Corrida Outono Feminino — Esporte</a></h3><p class="cat">Esporte · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 95,41</p>
-<a class="btn" href="https://s.shopee.com.br/30qjHfbryu" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
-<article class="card" data-cat="Ferramentas" data-store="Shopee" data-name="kit ferramentas 200 pecas ferramentas ferramentas shopee">
-<a class="thumb" href="/produto/kit-ferramentas-200-pecas-ferramentas/" aria-label="Ver Kit Ferramentas 200 Peças — Ferramentas"><img src="/img/kit-ferramentas-200-pecas-ferramentas.jpg" alt="Kit Ferramentas 200 Peças — Ferramentas" loading="lazy" width="750" height="750"><span class="badge">Shopee</span></a>
-<div class="card-body"><h3><a href="/produto/kit-ferramentas-200-pecas-ferramentas/">Kit Ferramentas 200 Peças — Ferramentas</a></h3><p class="cat">Ferramentas · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 32,90</p>
-<a class="btn" href="https://s.shopee.com.br/3LTZgEJs0B" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article></div>
+<a class="btn" href="https://s.shopee.com.br/5AvDrScWco" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article></div><script type="application/json" id="indice-produtos">[{"nome": "Kit 2 Mini Ventilador Portátil Recarregável USB — Verão", "cat": "Eletrônicos", "store": "Shopee", "img": "kit-2-mini-ventilador-portatil-recarregavel-usb.jpg", "link": "https://s.shopee.com.br/6VQfEwyl8R", "preco": "R$ 26,99", "antigo": "", "off": "", "slug": "kit-2-mini-ventilador-portatil-recarregavel-usb-verao", "w": 654, "h": 654}, {"nome": "Tapete Gelado Refrescante para Cães e Gatos — Pet", "cat": "Pet", "store": "Shopee", "img": "tapete-gelado-refrescante-caes-gatos-pet.jpg", "link": "https://s.shopee.com.br/4VfarPtwHY", "preco": "R$ 79,00", "antigo": "R$ 179,00", "off": "56% OFF", "slug": "tapete-gelado-refrescante-para-caes-e-gatos-pet", "w": 1024, "h": 1024}, {"nome": "Kit 2 Umidificador Atomizador de Ar Portátil — Casa", "cat": "Casa", "store": "Shopee", "img": "kit-2-umidificador-atomizador-ar-portatil.jpg", "link": "https://s.shopee.com.br/3qPu4IOmWo", "preco": "R$ 32,99", "antigo": "R$ 59,80", "off": "45% OFF", "slug": "kit-2-umidificador-atomizador-de-ar-portatil-casa", "w": 750, "h": 750}, {"nome": "Kit 2 Fraldas Bebê Piscina Reutilizável até 2 Anos Acqua di Mare", "cat": "Bebê", "store": "Shopee", "img": "kit-2-fraldas-bebe-piscina-reutilizavel-acqua-di-mare.jpg", "link": "https://s.shopee.com.br/9fNh16MceC", "preco": "R$ 73,50", "antigo": "R$ 98,00", "off": "25% OFF", "slug": "kit-2-fraldas-bebe-piscina-reutilizavel-ate-2-anos-acqua-di-mare", "w": 1024, "h": 1024}, {"nome": "Garrafa Térmica Squeeze 800ml com Alça — Academia e Esporte", "cat": "Esporte", "store": "Shopee", "img": "garrafa-termica-squeeze-800ml-alca-esporte.jpg", "link": "https://s.shopee.com.br/AUwo0klUO6", "preco": "R$ 34,90", "antigo": "R$ 49,90", "off": "30% OFF", "slug": "garrafa-termica-squeeze-800ml-com-alca-academia-e-esporte", "w": 799, "h": 799}, {"nome": "Kit Anasol FPS50 corporal + facial", "cat": "Beleza", "store": "Shopee", "img": "kit-anasol-fps50-corporal-facial.jpg", "link": "https://s.shopee.com.br/9fNXPJtOSp", "preco": "R$ 69,90", "antigo": "", "off": "", "slug": "kit-anasol-fps50-corporal-facial", "w": 800, "h": 800}, {"nome": "Sandália Vizzano salto grosso branca", "cat": "Moda", "store": "Mercado Livre", "img": "sandalia-vizzano-salto-grosso-branca.jpg", "link": "https://meli.la/2LeXbG1", "preco": "R$ 130,00", "antigo": "R$ 179,90", "off": "28% OFF", "slug": "sandalia-vizzano-salto-grosso-branca", "w": 640, "h": 640}, {"nome": "Blusa cetim gola boba dourada/prata", "cat": "Moda", "store": "Shopee", "img": "blusa-cetim-gola-boba-dourada-prata.jpg", "link": "https://s.shopee.com.br/5VXwqyh9b4", "preco": "R$ 25,11", "antigo": "", "off": "", "slug": "blusa-cetim-gola-boba-dourada-prata", "w": 600, "h": 800}, {"nome": "Kit lip oil + gloss Flor Coco", "cat": "Beleza", "store": "Shopee", "img": "kit-lip-oil-gloss-flor-coco.jpg", "link": "https://s.shopee.com.br/4B2arFQn7P", "preco": "R$ 23,90", "antigo": "", "off": "", "slug": "kit-lip-oil-gloss-flor-coco", "w": 800, "h": 800}, {"nome": "Vestido midi cetim branco fenda e bojo", "cat": "Moda", "store": "Mercado Livre", "img": "vestido-midi-cetim-branco-fenda-e-bojo.jpg", "link": "https://meli.la/1M3vu42", "preco": "R$ 99,90", "antigo": "", "off": "", "slug": "vestido-midi-cetim-branco-fenda-e-bojo", "w": 640, "h": 640}, {"nome": "Clutch festa branca/bege corrente dourada", "cat": "Moda", "store": "Shopee", "img": "clutch-festa-branca-bege-corrente-dourada.jpg", "link": "https://s.shopee.com.br/3VmsTBjHEp", "preco": "R$ 49,90", "antigo": "", "off": "", "slug": "clutch-festa-branca-bege-corrente-dourada", "w": 800, "h": 800}, {"nome": "Calça alfaiataria clara", "cat": "Moda", "store": "Shopee", "img": "calca-alfaiataria-clara.jpg", "link": "https://s.shopee.com.br/5LEWeVmJFp", "preco": "R$ 48,90", "antigo": "", "off": "", "slug": "calca-alfaiataria-clara", "w": 800, "h": 800}, {"nome": "Bolsa matelassê corrente dourada/off white", "cat": "Moda", "store": "Mercado Livre", "img": "bolsa-matelasse-corrente-dourada-off-white.jpg", "link": "https://meli.la/2iawVHy", "preco": "R$ 69,90", "antigo": "R$ 78,90", "off": "11% OFF", "slug": "bolsa-matelasse-corrente-dourada-off-white", "w": 640, "h": 640}, {"nome": "Vestido midi branco fenda, alcinha e bojo", "cat": "Moda", "store": "Shopee", "img": "vestido-midi-branco-fenda-alcinha-e-bojo.jpg", "link": "https://s.shopee.com.br/6L73qEtzXz", "preco": "R$ 53,99", "antigo": "", "off": "", "slug": "vestido-midi-branco-fenda-alcinha-e-bojo", "w": 600, "h": 800}, {"nome": "Protetor solar corporal Dermosol FPS 30", "cat": "Beleza", "store": "Shopee", "img": "protetor-solar-corporal-dermosol-fps-30.jpg", "link": "https://s.shopee.com.br/7Ag7nRqT83", "preco": "R$ 19,90", "antigo": "", "off": "", "slug": "protetor-solar-corporal-dermosol-fps-30", "w": 800, "h": 800}, {"nome": "Vestido jeans branco", "cat": "Moda", "store": "Shopee", "img": "vestido-jeans-branco.jpg", "link": "https://s.shopee.com.br/5qAkCpiOl1", "preco": "R$ 139,90", "antigo": "", "off": "", "slug": "vestido-jeans-branco", "w": 800, "h": 800}, {"nome": "Conjunto feminino calça pantalona alfaiataria e regata wide leg", "cat": "Moda", "store": "Shopee", "img": "conjunto-feminino-calca-pantalona-alfaiataria-e-regata-wide.jpg", "link": "https://s.shopee.com.br/8Ks5BUOXAG", "preco": "R$ 71,70", "antigo": "R$ 78,90", "off": "9% OFF", "slug": "conjunto-feminino-calca-pantalona-alfaiataria-e-regata-wide-leg", "w": 600, "h": 800}, {"nome": "Bolsa feminina pequena transversal mini bag alça de corrente", "cat": "Moda", "store": "Shopee", "img": "bolsa-feminina-pequena-transversal-mini-bag-alca-de-corrente.jpg", "link": "https://s.shopee.com.br/AKd9ZCXZcg", "preco": "R$ 39,95", "antigo": "R$ 99,90", "off": "60% OFF", "slug": "bolsa-feminina-pequena-transversal-mini-bag-alca-de-corrente", "w": 800, "h": 800}, {"nome": "Sandália feminina salto bloco 9cm amarração camurça festa", "cat": "Moda", "store": "Shopee", "img": "sandalia-feminina-salto-bloco-9cm-amarracao-camurca-festa.jpg", "link": "https://s.shopee.com.br/AKd9ZIrDXo", "preco": "R$ 59,90", "antigo": "R$ 89,90", "off": "33% OFF", "slug": "sandalia-feminina-salto-bloco-9cm-amarracao-camurca-festa", "w": 800, "h": 800}, {"nome": "Calça Jeans Wide Leg Cintura Alta — Moda Feminina", "cat": "Moda", "store": "Shopee", "img": "calca-jeans-wide-leg-cintura-alta-moda-feminina.jpg", "link": "https://s.shopee.com.br/5frUSNAdTs", "preco": "R$ 33,84", "antigo": "", "off": "", "slug": "calca-jeans-wide-leg-cintura-alta-moda-feminina", "w": 800, "h": 800}, {"nome": "Perfume Árabe Yara Isabelle 100ml — Perfumaria", "cat": "Beleza", "store": "Mercado Livre", "img": "perfume-arabe-yara-isabelle-100ml-perfumaria.jpg", "link": "https://meli.la/1X7s1Ka", "preco": "R$ 99,99", "antigo": "R$ 199,99", "off": "50% OFF", "slug": "perfume-arabe-yara-isabelle-100ml-perfumaria", "w": 640, "h": 640}, {"nome": "Vestido Rodado Soltinho Bolso Alcinha — Moda Feminina", "cat": "Moda", "store": "Mercado Livre", "img": "vestido-rodado-soltinho-bolso-alcinha-moda-feminina.jpg", "link": "https://meli.la/136tE4p", "preco": "R$ 34,90", "antigo": "R$ 49,90", "off": "30% OFF", "slug": "vestido-rodado-soltinho-bolso-alcinha-moda-feminina", "w": 591, "h": 591}, {"nome": "Perfume Árabe Sabah 100ml — Perfumaria", "cat": "Beleza", "store": "Mercado Livre", "img": "perfume-arabe-sabah-100ml-perfumaria.jpg", "link": "https://meli.la/1uQyEb1", "preco": "R$ 158,00", "antigo": "R$ 230,00", "off": "31% OFF", "slug": "perfume-arabe-sabah-100ml-perfumaria", "w": 640, "h": 640}, {"nome": "Vestido Festa Bolso Cetim Amarração — Moda Feminina", "cat": "Moda", "store": "Shopee", "img": "vestido-festa-bolso-cetim-amarracao-moda-feminina.jpg", "link": "https://s.shopee.com.br/5AvDrScWco", "preco": "R$ 52,80", "antigo": "", "off": "", "slug": "vestido-festa-bolso-cetim-amarracao-moda-feminina", "w": 800, "h": 800}, {"nome": "Climatizador Ventisol — Casa e Conforto", "cat": "Casa", "store": "Shopee", "img": "climatizador-ventisol-casa-e-conforto.jpg", "link": "https://s.shopee.com.br/7fcYq1YDPN", "preco": "R$ 599,99", "antigo": "", "off": "", "slug": "climatizador-ventisol-casa-e-conforto", "w": 800, "h": 800}, {"nome": "Clareador de Manchas Ácido Tranexâmico 30g — Skincare", "cat": "Beleza", "store": "Shopee", "img": "clareador-de-manchas-acido-tranexamico-30g-skincare.jpg", "link": "https://s.shopee.com.br/4qINSpVsaZ", "preco": "R$ 28,90", "antigo": "", "off": "", "slug": "clareador-de-manchas-acido-tranexamico-30g-skincare", "w": 800, "h": 800}, {"nome": "Sérum Clareador Facial Vitamina C Anti Manchas — Skincare", "cat": "Beleza", "store": "Shopee", "img": "serum-clareador-facial-vitamina-c-anti-manchas-skincare.jpg", "link": "https://s.shopee.com.br/9fNdDhmbFI", "preco": "R$ 49,90", "antigo": "", "off": "", "slug": "serum-clareador-facial-vitamina-c-anti-manchas-skincare", "w": 800, "h": 800}, {"nome": "Jogo de Panelas 13 Peças Teflon Tampa de Vidro — Cozinha", "cat": "Casa", "store": "Shopee", "img": "jogo-de-panelas-13-pecas-teflon-tampa-de-vidro-cozinha.jpg", "link": "https://s.shopee.com.br/3VmzsNwTOy", "preco": "R$ 130,90", "antigo": "", "off": "", "slug": "jogo-de-panelas-13-pecas-teflon-tampa-de-vidro-cozinha", "w": 800, "h": 800}, {"nome": "Fone Bluetooth X55 Gamer ENC — Eletrônicos", "cat": "Eletrônicos", "store": "Shopee", "img": "fone-bluetooth-x55-gamer-enc-eletronicos.jpg", "link": "https://s.shopee.com.br/8poWEDFMZ6", "preco": "R$ 20,37", "antigo": "", "off": "", "slug": "fone-bluetooth-x55-gamer-enc-eletronicos", "w": 800, "h": 800}, {"nome": "Macaquinho Fitness Suplex — Roupa de Academia", "cat": "Fitness", "store": "Shopee", "img": "macaquinho-fitness-suplex-roupa-de-academia.jpg", "link": "https://s.shopee.com.br/80FPEoOaIv", "preco": "R$ 29,99", "antigo": "", "off": "", "slug": "macaquinho-fitness-suplex-roupa-de-academia", "w": 600, "h": 600}, {"nome": "Creatina Dark Lab 1kg — Suplemento Fitness", "cat": "Fitness", "store": "Shopee", "img": "creatina-dark-lab-1kg-suplemento-fitness.jpg", "link": "https://s.shopee.com.br/2VuSgdpTA9", "preco": "R$ 87,90", "antigo": "", "off": "", "slug": "creatina-dark-lab-1kg-suplemento-fitness", "w": 635, "h": 635}, {"nome": "Massageador GOKOCO Profissional — Saúde e Bem-estar", "cat": "Saúde", "store": "Shopee", "img": "massageador-gokoco-profissional-saude-e-bem-estar.jpg", "link": "https://s.shopee.com.br/1LiVISqO4I", "preco": "R$ 79,00", "antigo": "", "off": "", "slug": "massageador-gokoco-profissional-saude-e-bem-estar", "w": 800, "h": 800}, {"nome": "Fone TWS Pro4 Bluetooth 5.3 — Eletrônicos", "cat": "Eletrônicos", "store": "Shopee", "img": "fone-tws-pro4-bluetooth-5-3-eletronicos.jpg", "link": "https://s.shopee.com.br/4qINSrzrxw", "preco": "R$ 40,98", "antigo": "", "off": "", "slug": "fone-tws-pro4-bluetooth-5-3-eletronicos", "w": 800, "h": 800}, {"nome": "Creatina Dark Lab 500g — Suplemento Fitness", "cat": "Fitness", "store": "Shopee", "img": "creatina-dark-lab-500g-suplemento-fitness.jpg", "link": "https://s.shopee.com.br/4LM6s0Hg8n", "preco": "R$ 49,90", "antigo": "", "off": "", "slug": "creatina-dark-lab-500g-suplemento-fitness", "w": 578, "h": 578}, {"nome": "Escova Facial Elétrica Silicone Recarregável — Cuidados com a Pele", "cat": "Saúde", "store": "Shopee", "img": "escova-facial-eletrica-silicone-recarregavel-cuidados-com-a.jpg", "link": "https://s.shopee.com.br/9V4D1SzENc", "preco": "R$ 13,99", "antigo": "", "off": "", "slug": "escova-facial-eletrica-silicone-recarregavel-cuidados-com-a-pele", "w": 800, "h": 800}, {"nome": "Tênis Corrida Chunta — Esporte", "cat": "Esporte", "store": "Shopee", "img": "tenis-corrida-chunta-esporte.jpg", "link": "https://s.shopee.com.br/2gDst3Cjy9", "preco": "R$ 153,81", "antigo": "", "off": "", "slug": "tenis-corrida-chunta-esporte", "w": 800, "h": 800}, {"nome": "Fralda Pampers Confort Sec XG 100un — Bebê", "cat": "Bebê", "store": "Shopee", "img": "fralda-pampers-confort-sec-xg-100un-bebe.jpg", "link": "https://s.shopee.com.br/80FPEpJiBE", "preco": "R$ 169,90", "antigo": "", "off": "", "slug": "fralda-pampers-confort-sec-xg-100un-bebe", "w": 800, "h": 800}, {"nome": "Jogo Chave Catraca 40/46 Peças — Ferramentas", "cat": "Ferramentas", "store": "Shopee", "img": "jogo-chave-catraca-40-46-pecas-ferramentas.jpg", "link": "https://s.shopee.com.br/AKdK0sCUMS", "preco": "R$ 28,99", "antigo": "", "off": "", "slug": "jogo-chave-catraca-40-46-pecas-ferramentas", "w": 800, "h": 800}, {"nome": "Caixa de Areia Alta com Pá — Higiene para Gatos", "cat": "Pet", "store": "Shopee", "img": "caixa-de-areia-alta-com-pa-higiene-para-gatos.jpg", "link": "https://s.shopee.com.br/AAJtokmCxo", "preco": "R$ 49,99", "antigo": "", "off": "", "slug": "caixa-de-areia-alta-com-pa-higiene-para-gatos", "w": 800, "h": 800}, {"nome": "Areia Gatíssimo Premium 4kg — Higiene para Gatos", "cat": "Pet", "store": "Shopee", "img": "areia-gatissimo-premium-4kg-higiene-para-gatos.jpg", "link": "https://s.shopee.com.br/4qINSwkVs0", "preco": "R$ 16,99", "antigo": "", "off": "", "slug": "areia-gatissimo-premium-4kg-higiene-para-gatos", "w": 800, "h": 800}, {"nome": "Aspirador Nasal Elétrico — Cuidados com o Bebê", "cat": "Bebê", "store": "Shopee", "img": "aspirador-nasal-eletrico-cuidados-com-o-bebe.jpg", "link": "https://s.shopee.com.br/9V4D1aVX1g", "preco": "R$ 46,97", "antigo": "", "off": "", "slug": "aspirador-nasal-eletrico-cuidados-com-o-bebe", "w": 800, "h": 800}, {"nome": "Tênis Corrida Outono Feminino — Esporte", "cat": "Esporte", "store": "Shopee", "img": "tenis-corrida-outono-feminino-esporte.jpg", "link": "https://s.shopee.com.br/30qjHfbryu", "preco": "R$ 95,41", "antigo": "", "off": "", "slug": "tenis-corrida-outono-feminino-esporte", "w": 800, "h": 800}, {"nome": "Kit Ferramentas 200 Peças — Ferramentas", "cat": "Ferramentas", "store": "Shopee", "img": "kit-ferramentas-200-pecas-ferramentas.jpg", "link": "https://s.shopee.com.br/3LTZgEJs0B", "preco": "R$ 32,90", "antigo": "", "off": "", "slug": "kit-ferramentas-200-pecas-ferramentas", "w": 750, "h": 750}]</script><div class="ver-mais-wrap" id="ver-mais-wrap"><button class="btn-ver-mais" id="ver-mais" type="button">Ver mais ofertas</button><p class="ver-mais-info" id="ver-mais-info">Mostrando 24 de 43 ofertas</p></div><noscript><style>#ver-mais-wrap{display:none}</style></noscript>
 <div class="vazio" id="sem-resultado" style="display:none">Nenhuma oferta encontrada para essa busca. Tente outra palavra.</div>
 </main>
 <footer><div class="rodape">
-<div><h3>♛ Império Achados</h3><p>Achadinhos e ofertas selecionados das maiores lojas do Brasil, com preço conferido e link direto para você comprar na loja oficial.</p></div>
-<div><h3>Categorias</h3><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/categoria/casa/">Casa</a><a href="/categoria/eletronicos/">Eletrônicos</a><a href="/categoria/saude/">Saúde</a><a href="/categoria/fitness/">Fitness</a><a href="/categoria/pet/">Pet</a><a href="/categoria/bebe/">Bebê</a><a href="/categoria/esporte/">Esporte</a><a href="/categoria/ferramentas/">Ferramentas</a></div>
-<div><h3>Lojas</h3><a href="/plataforma/shopee/">Shopee</a><a href="/plataforma/mercado-livre/">Mercado Livre</a><a href="/plataforma/amazon/">Amazon</a><a href="/plataforma/hotmart/">Hotmart</a><a href="/plataforma/eduzz/">Eduzz</a><a href="/plataforma/cakto/">Cakto</a><a href="/plataforma/monetizze/">Monetizze</a></div>
-<p class="transp">#publi · Os links desta vitrine são de afiliado: se você comprar por eles, podemos receber uma comissão da loja, sem custo extra para você. Preços conferidos em 01/01/2027 e sujeitos a mudança na loja. Entrega, pagamento e devolução são feitos pela loja onde você fechar a compra.</p>
+<div class="rodape-marca"><h3><span class="coroa" aria-hidden="true">♛</span> Império Achados</h3><p>Achadinhos com preço conferido e link direto para comprar na loja oficial.</p><p class="rodape-lojas">Ofertas da <a href="/plataforma/shopee/">Shopee</a> e do <a href="/plataforma/mercado-livre/">Mercado Livre</a> #publi</p></div>
+<nav aria-label="Categorias"><h3>Categorias</h3><div class="rodape-cats"><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/categoria/casa/">Casa</a><a href="/categoria/eletronicos/">Eletrônicos</a><a href="/categoria/saude/">Saúde</a><a href="/categoria/fitness/">Fitness</a><a href="/categoria/pet/">Pet</a><a href="/categoria/bebe/">Bebê</a><a href="/categoria/esporte/">Esporte</a><a href="/categoria/ferramentas/">Ferramentas</a></div></nav>
+<nav class="rodape-uteis" aria-label="Links úteis"><h3>Links úteis</h3><a href="/ofertas/">Todas as ofertas</a><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/categoria/casa/">Casa</a><a href="/categoria/eletronicos/">Eletrônicos</a><a href="/categoria/pet/">Pet</a></nav>
+<p class="transp">#publi · Links de afiliado: podemos receber comissão da loja, sem custo extra para você. Preços conferidos em 01/01/2027 e podem mudar; compra, entrega e devolução direto na loja.</p>
 </div></footer>
 <script>
 (function(){
@@ -347,21 +285,88 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
   }
   var grid=document.getElementById('grid');
   if(grid){
-    var cards=[].slice.call(grid.querySelectorAll('.card'));
+    var htmlOriginal=grid.innerHTML;
     var busca=document.getElementById('busca-input');
     var count=document.getElementById('count');
+    var verMais=document.getElementById('ver-mais');
+    var verMaisWrap=document.getElementById('ver-mais-wrap');
+    var verMaisInfo=document.getElementById('ver-mais-info');
     var filtro={tipo:'all',valor:''};
+    var indice=[];
+    var elIndice=document.getElementById('indice-produtos');
+    if(elIndice){try{indice=JSON.parse(elIndice.textContent);}catch(e){indice=[];}}
+    var POR_LOTE=24;
+    var inicial=grid.querySelectorAll('.card').length;
+    var lista=indice,mostrados=inicial;
+    function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+    function montarCard(p){
+      var art=document.createElement('article');art.className='card';
+      var thumb=document.createElement('a');thumb.className='thumb';thumb.href='/produto/'+p.slug+'/';
+      thumb.setAttribute('aria-label','Ver '+p.nome);
+      var img=document.createElement('img');img.src='/img/'+p.img;img.alt=p.nome;img.loading='lazy';
+      img.width=p.w;img.height=p.h;thumb.appendChild(img);
+      var badge=document.createElement('span');
+      badge.className='badge'+(p.store==='Mercado Livre'?' ml':'');badge.textContent=p.store;
+      thumb.appendChild(badge);
+      if(p.off){var off=document.createElement('span');off.className='off';off.textContent=p.off;thumb.appendChild(off);}
+      art.appendChild(thumb);
+      var body=document.createElement('div');body.className='card-body';
+      var h3=document.createElement('h3');var a=document.createElement('a');
+      a.href='/produto/'+p.slug+'/';a.textContent=p.nome;h3.appendChild(a);body.appendChild(h3);
+      var cat=document.createElement('p');cat.className='cat';cat.textContent=p.cat+' · '+p.store;body.appendChild(cat);
+      var old=document.createElement('p');
+      if(p.antigo){old.className='old';old.textContent=p.antigo;}
+      else{old.className='old vazio';old.setAttribute('aria-hidden','true');old.innerHTML='&nbsp;';}
+      body.appendChild(old);
+      var price=document.createElement('p');price.className='price';price.textContent=p.preco;body.appendChild(price);
+      var btn=document.createElement('a');btn.className='btn';btn.href=p.link;btn.target='_blank';
+      btn.rel='sponsored nofollow noopener';btn.textContent='Ver oferta';body.appendChild(btn);
+      art.appendChild(body);
+      return art;
+    }
+    function atualizarVerMais(){
+      if(count)count.textContent=lista.length+(lista.length===1?' oferta':' ofertas');
+      if(verMaisInfo)verMaisInfo.textContent='Mostrando '+Math.min(mostrados,lista.length)+
+        ' de '+lista.length+(lista.length===1?' oferta':' ofertas');
+      if(verMaisWrap)verMaisWrap.style.display=(indice.length&&mostrados<lista.length)?'':'none';
+    }
     function aplicar(){
-      var q=busca?busca.value.trim().toLowerCase():'';
-      var vis=0;
-      cards.forEach(function(c){
-        var okF=filtro.tipo==='all'||(filtro.tipo==='cat'?c.dataset.cat===filtro.valor:c.dataset.store===filtro.valor);
-        var okQ=!q||c.dataset.name.indexOf(q)>-1;
-        var show=okF&&okQ;c.style.display=show?'':'none';if(show)vis++;
-      });
-      if(count)count.textContent=vis+(vis===1?' oferta':' ofertas');
+      var q=busca?semAcento(busca.value.trim()):'';
+      var filtrando=!!q||filtro.tipo!=='all';
       var vazio=document.getElementById('sem-resultado');
-      if(vazio)vazio.style.display=vis?'none':'block';
+      if(!filtrando||!indice.length){
+        grid.innerHTML=htmlOriginal;
+        lista=indice;mostrados=inicial;
+        if(vazio)vazio.style.display='none';
+        atualizarVerMais();
+        return;
+      }
+      lista=indice.filter(function(p){
+        var okF=filtro.tipo==='all'||(filtro.tipo==='cat'?p.cat===filtro.valor:p.store===filtro.valor);
+        var okQ=!q||semAcento(p.nome+' '+p.cat+' '+p.store).indexOf(q)>-1;
+        return okF&&okQ;
+      });
+      mostrados=Math.min(POR_LOTE,lista.length);
+      grid.innerHTML='';
+      lista.slice(0,mostrados).forEach(function(p){grid.appendChild(montarCard(p));});
+      if(vazio)vazio.style.display=lista.length?'none':'block';
+      atualizarVerMais();
+    }
+    if(verMais){
+      verMais.addEventListener('click',function(){
+        var proximos=lista.slice(mostrados,mostrados+POR_LOTE);
+        var primeiro=null;
+        proximos.forEach(function(p){
+          var c=montarCard(p);grid.appendChild(c);
+          if(!primeiro)primeiro=c;
+        });
+        mostrados+=proximos.length;
+        atualizarVerMais();
+        if(primeiro){
+          var link=primeiro.querySelector('a');
+          if(link)link.focus({preventScroll:true});
+        }
+      });
     }
     document.querySelectorAll('[data-filtro]').forEach(function(ch){
       ch.addEventListener('click',function(e){

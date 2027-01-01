@@ -115,13 +115,27 @@ details{border-bottom:1px solid var(--borda);padding:6px 0}
 details summary{font-weight:700;cursor:pointer;padding:10px 0;color:var(--violeta)}
 details p{margin:0 0 12px;color:#3d3157}
 .vazio{background:#fff;border-radius:16px;padding:28px;text-align:center;color:var(--muted)}
-footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
-.rodape{max-width:1200px;margin:auto;padding:34px 16px;display:grid;gap:24px}
-@media(min-width:800px){.rodape{grid-template-columns:2fr 1fr 1fr}}
-.rodape h3{color:#fff;font-family:Fraunces,Georgia,serif;margin:0 0 10px}
-.rodape a{color:#d9ccff;text-decoration:none;display:block;padding:4px 0}
+.ver-mais-wrap{text-align:center;margin:26px 0 8px}
+.btn-ver-mais{border:0;background:var(--violeta);color:#fff;font-weight:900;font-size:1.05rem;padding:15px 34px;border-radius:999px;cursor:pointer;min-height:52px;box-shadow:0 8px 22px rgba(43,16,85,.28);width:min(100%,420px)}
+.btn-ver-mais:hover{background:var(--violeta2)}
+.ver-mais-info{color:var(--muted);font-weight:600;margin:10px 0 0;font-size:.92rem}
+footer{background:linear-gradient(120deg,var(--violeta),var(--violeta2));color:#e6dcff;margin-top:36px}
+.rodape{max-width:1200px;margin:auto;padding:28px 16px 18px;display:grid;gap:20px 28px}
+@media(min-width:860px){.rodape{grid-template-columns:1.35fr 1.25fr .75fr;align-items:start}}
+.rodape h3{color:#fff;font-family:Fraunces,Georgia,serif;font-size:1.08rem;margin:0 0 9px}
+.rodape p{margin:0;line-height:1.5}
+.rodape a{color:#d9ccff;text-decoration:none}
 .rodape a:hover{color:var(--dourado)}
-.rodape .transp{font-size:.85rem;color:#bda9e8;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;grid-column:1/-1}
+.rodape-marca h3{font-size:1.35rem}
+.rodape-marca .coroa{color:var(--dourado)}
+.rodape-lojas{margin-top:10px!important;font-weight:700;color:#fff}
+.rodape-lojas a{color:var(--dourado)}
+.rodape-cats{display:flex;flex-wrap:wrap;gap:7px}
+.rodape-cats a{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 12px;font-size:.9rem;font-weight:600;line-height:1.2}
+.rodape-cats a:hover{border-color:var(--dourado)}
+.rodape-uteis a{display:block;padding:3px 0;font-weight:600}
+@media(max-width:859px){.rodape-uteis{display:flex;flex-wrap:wrap;gap:4px 18px}.rodape-uteis h3{flex-basis:100%}}
+.rodape .transp{font-size:.82rem;color:#bda9e8;border-top:1px solid rgba(255,255,255,.18);padding-top:12px;grid-column:1/-1;line-height:1.45}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
 .reveal.visivel{opacity:1;transform:none}
 @media(max-width:640px){.slide{grid-template-columns:1fr}.slide .foto img{max-height:220px}.topo{position:static}.produto{padding:16px}.nav{order:3;flex-basis:100%;padding-bottom:2px}.topo-in{gap:10px;padding:12px 16px 8px}}
@@ -144,8 +158,8 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
 <p class="migalhas"><a href="/">Início</a> › Bebê</p>
 <section class="hero"><h1>Bebê: achadinhos e ofertas</h1><p>Fraldas e itens de cuidado para o bebê, com preço conferido e link direto para a loja oficial.</p></section>
 <nav class="chips" aria-label="Categorias e lojas"><a class="chip" href="/ofertas/">Todas as ofertas</a><a class="chip" href="/categoria/moda/">Moda</a><a class="chip" href="/categoria/beleza/">Beleza</a><a class="chip" href="/categoria/casa/">Casa</a><a class="chip" href="/categoria/eletronicos/">Eletrônicos</a><a class="chip" href="/categoria/saude/">Saúde</a><a class="chip" href="/categoria/fitness/">Fitness</a><a class="chip" href="/categoria/pet/">Pet</a><a class="chip" href="/categoria/bebe/">Bebê</a><a class="chip" href="/categoria/esporte/">Esporte</a><a class="chip" href="/categoria/ferramentas/">Ferramentas</a><a class="chip" href="/plataforma/shopee/">Shopee</a><a class="chip" href="/plataforma/mercado-livre/">Mercado Livre</a></nav>
-<div class="sec-head"><h2>Ofertas de Bebê</h2><span class="count">3 ofertas</span></div>
-<div class="grid"><article class="card" data-cat="Bebê" data-store="Shopee" data-name="kit 2 fraldas bebe piscina reutilizavel ate 2 anos acqua di mare bebe shopee">
+<div class="sec-head"><h2>Ofertas de Bebê</h2><span class="count" id="count">3 ofertas</span></div>
+<div class="grid" id="grid"><article class="card" data-cat="Bebê" data-store="Shopee" data-name="kit 2 fraldas bebe piscina reutilizavel ate 2 anos acqua di mare bebe shopee">
 <a class="thumb" href="/produto/kit-2-fraldas-bebe-piscina-reutilizavel-ate-2-anos-acqua-di-mare/" aria-label="Ver Kit 2 Fraldas Bebê Piscina Reutilizável até 2 Anos Acqua di Mare"><img src="/img/kit-2-fraldas-bebe-piscina-reutilizavel-acqua-di-mare.jpg" alt="Kit 2 Fraldas Bebê Piscina Reutilizável até 2 Anos Acqua di Mare" loading="lazy" width="1024" height="1024"><span class="badge">Shopee</span><span class="off">25% OFF</span></a>
 <div class="card-body"><h3><a href="/produto/kit-2-fraldas-bebe-piscina-reutilizavel-ate-2-anos-acqua-di-mare/">Kit 2 Fraldas Bebê Piscina Reutilizável até 2 Anos Acqua di Mare</a></h3><p class="cat">Bebê · Shopee</p><p class="old">R$ 98,00</p><p class="price">R$ 73,50</p>
 <a class="btn" href="https://s.shopee.com.br/9fNh16MceC" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article>
@@ -156,13 +170,14 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
 <article class="card" data-cat="Bebê" data-store="Shopee" data-name="aspirador nasal eletrico cuidados com o bebe bebe shopee">
 <a class="thumb" href="/produto/aspirador-nasal-eletrico-cuidados-com-o-bebe/" aria-label="Ver Aspirador Nasal Elétrico — Cuidados com o Bebê"><img src="/img/aspirador-nasal-eletrico-cuidados-com-o-bebe.jpg" alt="Aspirador Nasal Elétrico — Cuidados com o Bebê" loading="lazy" width="800" height="800"><span class="badge">Shopee</span></a>
 <div class="card-body"><h3><a href="/produto/aspirador-nasal-eletrico-cuidados-com-o-bebe/">Aspirador Nasal Elétrico — Cuidados com o Bebê</a></h3><p class="cat">Bebê · Shopee</p><p class="old vazio" aria-hidden="true">&nbsp;</p><p class="price">R$ 46,97</p>
-<a class="btn" href="https://s.shopee.com.br/9V4D1aVX1g" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article></div>
+<a class="btn" href="https://s.shopee.com.br/9V4D1aVX1g" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></div></article></div><script type="application/json" id="indice-produtos">[{"nome": "Kit 2 Fraldas Bebê Piscina Reutilizável até 2 Anos Acqua di Mare", "cat": "Bebê", "store": "Shopee", "img": "kit-2-fraldas-bebe-piscina-reutilizavel-acqua-di-mare.jpg", "link": "https://s.shopee.com.br/9fNh16MceC", "preco": "R$ 73,50", "antigo": "R$ 98,00", "off": "25% OFF", "slug": "kit-2-fraldas-bebe-piscina-reutilizavel-ate-2-anos-acqua-di-mare", "w": 1024, "h": 1024}, {"nome": "Fralda Pampers Confort Sec XG 100un — Bebê", "cat": "Bebê", "store": "Shopee", "img": "fralda-pampers-confort-sec-xg-100un-bebe.jpg", "link": "https://s.shopee.com.br/80FPEpJiBE", "preco": "R$ 169,90", "antigo": "", "off": "", "slug": "fralda-pampers-confort-sec-xg-100un-bebe", "w": 800, "h": 800}, {"nome": "Aspirador Nasal Elétrico — Cuidados com o Bebê", "cat": "Bebê", "store": "Shopee", "img": "aspirador-nasal-eletrico-cuidados-com-o-bebe.jpg", "link": "https://s.shopee.com.br/9V4D1aVX1g", "preco": "R$ 46,97", "antigo": "", "off": "", "slug": "aspirador-nasal-eletrico-cuidados-com-o-bebe", "w": 800, "h": 800}]</script>
+<div class="vazio" id="sem-resultado" style="display:none">Nenhuma oferta encontrada para essa busca nesta categoria.</div>
 </main>
 <footer><div class="rodape">
-<div><h3>♛ Império Achados</h3><p>Achadinhos e ofertas selecionados das maiores lojas do Brasil, com preço conferido e link direto para você comprar na loja oficial.</p></div>
-<div><h3>Categorias</h3><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/categoria/casa/">Casa</a><a href="/categoria/eletronicos/">Eletrônicos</a><a href="/categoria/saude/">Saúde</a><a href="/categoria/fitness/">Fitness</a><a href="/categoria/pet/">Pet</a><a href="/categoria/bebe/">Bebê</a><a href="/categoria/esporte/">Esporte</a><a href="/categoria/ferramentas/">Ferramentas</a></div>
-<div><h3>Lojas</h3><a href="/plataforma/shopee/">Shopee</a><a href="/plataforma/mercado-livre/">Mercado Livre</a><a href="/plataforma/amazon/">Amazon</a><a href="/plataforma/hotmart/">Hotmart</a><a href="/plataforma/eduzz/">Eduzz</a><a href="/plataforma/cakto/">Cakto</a><a href="/plataforma/monetizze/">Monetizze</a></div>
-<p class="transp">#publi · Os links desta vitrine são de afiliado: se você comprar por eles, podemos receber uma comissão da loja, sem custo extra para você. Preços conferidos em 01/01/2027 e sujeitos a mudança na loja. Entrega, pagamento e devolução são feitos pela loja onde você fechar a compra.</p>
+<div class="rodape-marca"><h3><span class="coroa" aria-hidden="true">♛</span> Império Achados</h3><p>Achadinhos com preço conferido e link direto para comprar na loja oficial.</p><p class="rodape-lojas">Ofertas da <a href="/plataforma/shopee/">Shopee</a> e do <a href="/plataforma/mercado-livre/">Mercado Livre</a> #publi</p></div>
+<nav aria-label="Categorias"><h3>Categorias</h3><div class="rodape-cats"><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/categoria/casa/">Casa</a><a href="/categoria/eletronicos/">Eletrônicos</a><a href="/categoria/saude/">Saúde</a><a href="/categoria/fitness/">Fitness</a><a href="/categoria/pet/">Pet</a><a href="/categoria/bebe/">Bebê</a><a href="/categoria/esporte/">Esporte</a><a href="/categoria/ferramentas/">Ferramentas</a></div></nav>
+<nav class="rodape-uteis" aria-label="Links úteis"><h3>Links úteis</h3><a href="/ofertas/">Todas as ofertas</a><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/categoria/casa/">Casa</a><a href="/categoria/eletronicos/">Eletrônicos</a><a href="/categoria/pet/">Pet</a></nav>
+<p class="transp">#publi · Links de afiliado: podemos receber comissão da loja, sem custo extra para você. Preços conferidos em 01/01/2027 e podem mudar; compra, entrega e devolução direto na loja.</p>
 </div></footer>
 <script>
 (function(){
@@ -186,21 +201,88 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
   }
   var grid=document.getElementById('grid');
   if(grid){
-    var cards=[].slice.call(grid.querySelectorAll('.card'));
+    var htmlOriginal=grid.innerHTML;
     var busca=document.getElementById('busca-input');
     var count=document.getElementById('count');
+    var verMais=document.getElementById('ver-mais');
+    var verMaisWrap=document.getElementById('ver-mais-wrap');
+    var verMaisInfo=document.getElementById('ver-mais-info');
     var filtro={tipo:'all',valor:''};
+    var indice=[];
+    var elIndice=document.getElementById('indice-produtos');
+    if(elIndice){try{indice=JSON.parse(elIndice.textContent);}catch(e){indice=[];}}
+    var POR_LOTE=24;
+    var inicial=grid.querySelectorAll('.card').length;
+    var lista=indice,mostrados=inicial;
+    function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+    function montarCard(p){
+      var art=document.createElement('article');art.className='card';
+      var thumb=document.createElement('a');thumb.className='thumb';thumb.href='/produto/'+p.slug+'/';
+      thumb.setAttribute('aria-label','Ver '+p.nome);
+      var img=document.createElement('img');img.src='/img/'+p.img;img.alt=p.nome;img.loading='lazy';
+      img.width=p.w;img.height=p.h;thumb.appendChild(img);
+      var badge=document.createElement('span');
+      badge.className='badge'+(p.store==='Mercado Livre'?' ml':'');badge.textContent=p.store;
+      thumb.appendChild(badge);
+      if(p.off){var off=document.createElement('span');off.className='off';off.textContent=p.off;thumb.appendChild(off);}
+      art.appendChild(thumb);
+      var body=document.createElement('div');body.className='card-body';
+      var h3=document.createElement('h3');var a=document.createElement('a');
+      a.href='/produto/'+p.slug+'/';a.textContent=p.nome;h3.appendChild(a);body.appendChild(h3);
+      var cat=document.createElement('p');cat.className='cat';cat.textContent=p.cat+' · '+p.store;body.appendChild(cat);
+      var old=document.createElement('p');
+      if(p.antigo){old.className='old';old.textContent=p.antigo;}
+      else{old.className='old vazio';old.setAttribute('aria-hidden','true');old.innerHTML='&nbsp;';}
+      body.appendChild(old);
+      var price=document.createElement('p');price.className='price';price.textContent=p.preco;body.appendChild(price);
+      var btn=document.createElement('a');btn.className='btn';btn.href=p.link;btn.target='_blank';
+      btn.rel='sponsored nofollow noopener';btn.textContent='Ver oferta';body.appendChild(btn);
+      art.appendChild(body);
+      return art;
+    }
+    function atualizarVerMais(){
+      if(count)count.textContent=lista.length+(lista.length===1?' oferta':' ofertas');
+      if(verMaisInfo)verMaisInfo.textContent='Mostrando '+Math.min(mostrados,lista.length)+
+        ' de '+lista.length+(lista.length===1?' oferta':' ofertas');
+      if(verMaisWrap)verMaisWrap.style.display=(indice.length&&mostrados<lista.length)?'':'none';
+    }
     function aplicar(){
-      var q=busca?busca.value.trim().toLowerCase():'';
-      var vis=0;
-      cards.forEach(function(c){
-        var okF=filtro.tipo==='all'||(filtro.tipo==='cat'?c.dataset.cat===filtro.valor:c.dataset.store===filtro.valor);
-        var okQ=!q||c.dataset.name.indexOf(q)>-1;
-        var show=okF&&okQ;c.style.display=show?'':'none';if(show)vis++;
-      });
-      if(count)count.textContent=vis+(vis===1?' oferta':' ofertas');
+      var q=busca?semAcento(busca.value.trim()):'';
+      var filtrando=!!q||filtro.tipo!=='all';
       var vazio=document.getElementById('sem-resultado');
-      if(vazio)vazio.style.display=vis?'none':'block';
+      if(!filtrando||!indice.length){
+        grid.innerHTML=htmlOriginal;
+        lista=indice;mostrados=inicial;
+        if(vazio)vazio.style.display='none';
+        atualizarVerMais();
+        return;
+      }
+      lista=indice.filter(function(p){
+        var okF=filtro.tipo==='all'||(filtro.tipo==='cat'?p.cat===filtro.valor:p.store===filtro.valor);
+        var okQ=!q||semAcento(p.nome+' '+p.cat+' '+p.store).indexOf(q)>-1;
+        return okF&&okQ;
+      });
+      mostrados=Math.min(POR_LOTE,lista.length);
+      grid.innerHTML='';
+      lista.slice(0,mostrados).forEach(function(p){grid.appendChild(montarCard(p));});
+      if(vazio)vazio.style.display=lista.length?'none':'block';
+      atualizarVerMais();
+    }
+    if(verMais){
+      verMais.addEventListener('click',function(){
+        var proximos=lista.slice(mostrados,mostrados+POR_LOTE);
+        var primeiro=null;
+        proximos.forEach(function(p){
+          var c=montarCard(p);grid.appendChild(c);
+          if(!primeiro)primeiro=c;
+        });
+        mostrados+=proximos.length;
+        atualizarVerMais();
+        if(primeiro){
+          var link=primeiro.querySelector('a');
+          if(link)link.focus({preventScroll:true});
+        }
+      });
     }
     document.querySelectorAll('[data-filtro]').forEach(function(ch){
       ch.addEventListener('click',function(e){
