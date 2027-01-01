@@ -40,8 +40,9 @@ a{color:var(--violeta2)}img{max-width:100%}
 .busca{flex:1;min-width:200px;display:flex;background:#fff;border-radius:999px;overflow:hidden}
 .busca input{flex:1;border:0;padding:12px 18px;font-size:1rem;min-width:0}
 .busca button{border:0;background:var(--dourado);color:var(--violeta);font-weight:800;padding:0 20px;cursor:pointer;min-height:44px}
-.nav{display:flex;gap:4px;flex-wrap:wrap}
-.nav a{color:#efe9ff;text-decoration:none;font-weight:600;padding:8px 10px;border-radius:8px}
+.nav{display:flex;gap:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:#efe9ff;text-decoration:none;font-weight:600;padding:8px 9px;border-radius:8px;white-space:nowrap;font-size:.95rem}
 .nav a:hover{background:rgba(255,255,255,.14);color:#fff}
 .faixa{background:var(--dourado);color:var(--violeta);text-align:center;font-weight:700;padding:7px 12px;font-size:.92rem}
 main{max-width:1200px;margin:auto;padding:18px 16px 40px}
@@ -123,7 +124,7 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
 .rodape .transp{font-size:.85rem;color:#bda9e8;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;grid-column:1/-1}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
 .reveal.visivel{opacity:1;transform:none}
-@media(max-width:640px){.slide{grid-template-columns:1fr}.slide .foto img{max-height:220px}.topo{position:static}.produto{padding:16px}}
+@media(max-width:640px){.slide{grid-template-columns:1fr}.slide .foto img{max-height:220px}.topo{position:static}.produto{padding:16px}.nav{order:3;flex-basis:100%;padding-bottom:2px}.topo-in{gap:10px;padding:12px 16px 8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Império Achados", "url": "https://imperioachados.shop/", "logo": "https://imperioachados.shop/favicon.svg", "description": "Achadinhos e ofertas selecionados da Shopee, Mercado Livre e outras lojas, com preço conferido e link direto para comprar."}</script>
@@ -136,7 +137,7 @@ footer{background:var(--violeta);color:#e6dcff;margin-top:36px}
 <header class="topo"><div class="topo-in">
 <a class="logo" href="/"><span class="coroa" aria-hidden="true">♛</span><span>Império Achados<small>achadinhos e ofertas</small></span></a>
 <form class="busca" action="/ofertas/" method="get" role="search"><label class="skip" for="busca-input">Buscar produto</label><input id="busca-input" name="q" type="search" placeholder="Busque vestido, perfume, fone, creatina…" autocomplete="off"><button type="submit">Buscar</button></form>
-<nav class="nav" aria-label="Principal"><a href="/">Início</a><a href="/ofertas/">Ofertas</a><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/plataforma/shopee/">Shopee</a><a href="/plataforma/mercado-livre/">Mercado Livre</a></nav>
+<nav class="nav" aria-label="Principal"><a href="/">Início</a><a href="/ofertas/">Ofertas</a><a href="/categoria/moda/">Moda</a><a href="/categoria/beleza/">Beleza</a><a href="/categoria/casa/">Casa</a><a href="/categoria/eletronicos/">Eletrônicos</a><a href="/categoria/pet/">Pet</a></nav>
 </div></header>
 <div class="faixa">Ofertas selecionadas com preço conferido · compra direto na loja oficial #publi</div>
 <main id="conteudo">
