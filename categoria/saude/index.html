@@ -197,7 +197,6 @@ footer{background:linear-gradient(120deg,var(--violeta),var(--violeta2));color:#
   }
   var grid=document.getElementById('grid');
   if(grid){
-    var htmlOriginal=grid.innerHTML;
     var busca=document.getElementById('busca-input');
     var count=document.getElementById('count');
     var verMais=document.getElementById('ver-mais');
@@ -207,9 +206,16 @@ footer{background:linear-gradient(120deg,var(--violeta),var(--violeta2));color:#
     var indice=[];
     var elIndice=document.getElementById('indice-produtos');
     if(elIndice){try{indice=JSON.parse(elIndice.textContent);}catch(e){indice=[];}}
-    var POR_LOTE=24;
-    var inicial=grid.querySelectorAll('.card').length;
-    var lista=indice,mostrados=inicial;
+    function colunas(){
+      if(window.matchMedia('(min-width:1200px)').matches)return 5;
+      if(window.matchMedia('(min-width:1024px)').matches)return 4;
+      if(window.matchMedia('(min-width:700px)').matches)return 3;
+      return 2;
+    }
+    /* Lote sempre fecha a última linha da grade: 25 (5 colunas) ou 24 (2/3/4 colunas),
+       sem buraco vazio antes do botão "Ver mais ofertas". */
+    function lote(){return colunas()===5?25:24;}
+    var lista=indice,mostrados=Math.min(lote(),lista.length);
     function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
     function montarCard(p){
       var art=document.createElement('article');art.className='card';
@@ -242,31 +248,36 @@ footer{background:linear-gradient(120deg,var(--violeta),var(--violeta2));color:#
         ' de '+lista.length+(lista.length===1?' oferta':' ofertas');
       if(verMaisWrap)verMaisWrap.style.display=(indice.length&&mostrados<lista.length)?'':'none';
     }
+    function renderizar(){
+      grid.innerHTML='';
+      lista.slice(0,mostrados).forEach(function(p){grid.appendChild(montarCard(p));});
+      atualizarVerMais();
+    }
     function aplicar(){
       var q=busca?semAcento(busca.value.trim()):'';
       var filtrando=!!q||filtro.tipo!=='all';
       var vazio=document.getElementById('sem-resultado');
-      if(!filtrando||!indice.length){
-        grid.innerHTML=htmlOriginal;
-        lista=indice;mostrados=inicial;
+      if(!indice.length){
         if(vazio)vazio.style.display='none';
         atualizarVerMais();
         return;
       }
-      lista=indice.filter(function(p){
-        var okF=filtro.tipo==='all'||(filtro.tipo==='cat'?p.cat===filtro.valor:p.store===filtro.valor);
-        var okQ=!q||semAcento(p.nome+' '+p.cat+' '+p.store).indexOf(q)>-1;
-        return okF&&okQ;
-      });
-      mostrados=Math.min(POR_LOTE,lista.length);
-      grid.innerHTML='';
-      lista.slice(0,mostrados).forEach(function(p){grid.appendChild(montarCard(p));});
+      if(!filtrando){
+        lista=indice;
+      }else{
+        lista=indice.filter(function(p){
+          var okF=filtro.tipo==='all'||(filtro.tipo==='cat'?p.cat===filtro.valor:p.store===filtro.valor);
+          var okQ=!q||semAcento(p.nome+' '+p.cat+' '+p.store).indexOf(q)>-1;
+          return okF&&okQ;
+        });
+      }
+      mostrados=Math.min(lote(),lista.length);
       if(vazio)vazio.style.display=lista.length?'none':'block';
-      atualizarVerMais();
+      renderizar();
     }
     if(verMais){
       verMais.addEventListener('click',function(){
-        var proximos=lista.slice(mostrados,mostrados+POR_LOTE);
+        var proximos=lista.slice(mostrados,mostrados+lote());
         var primeiro=null;
         proximos.forEach(function(p){
           var c=montarCard(p);grid.appendChild(c);
@@ -295,6 +306,21 @@ footer{background:linear-gradient(120deg,var(--violeta),var(--violeta2));color:#
       var q=new URLSearchParams(location.search).get('q');
       if(q)busca.value=q;
     }
+    /* Ao mudar o nº de colunas (girar o celular, redimensionar), realinha o lote
+       para a última linha continuar completa enquanto houver botão. */
+    var colunasAntes=colunas(),timerResize;
+    window.addEventListener('resize',function(){
+      clearTimeout(timerResize);
+      timerResize=setTimeout(function(){
+        var c=colunas();
+        if(c===colunasAntes)return;
+        colunasAntes=c;
+        if(mostrados<lista.length){
+          mostrados=Math.min(lista.length,Math.max(lote(),Math.round(mostrados/lote())*lote()));
+          renderizar();
+        }
+      },150);
+    });
     aplicar();
   }
   if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
