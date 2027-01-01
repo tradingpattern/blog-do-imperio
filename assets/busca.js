@@ -16,3 +16,11 @@
   var form=document.getElementById('busca-form');
   if(form)form.addEventListener('submit',function(e){e.preventDefault();filtrar();});
 })();
+(function(){
+  var form=document.getElementById('captura-form');if(!form)return;
+  form.addEventListener('submit',function(e){e.preventDefault();
+    var email=document.getElementById('captura-email').value.trim();if(!email)return;
+    var ok=document.getElementById('captura-ok');if(ok)ok.hidden=false;
+    window.location.href='mailto:tradingparttern@gmail.com?subject='+encodeURIComponent('Achadinhos da semana — quero receber')+'&body='+encodeURIComponent('Quero receber os achadinhos da semana neste e-mail: '+email);
+  });
+})();
