@@ -13,8 +13,6 @@ jobs:
           ls -la
           unzip -o imperio-blog.zip
           ls -la
-          ls artigos | head -20
-          ls categorias | head -20
       - name: Commit dos arquivos extraidos
         run: |
           git config user.name "github-actions[bot]"
